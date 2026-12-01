@@ -142,25 +142,30 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 <summary>Entrée</summary>
 
 #### Ce qui a été fait
-- Présentation de notre concept et de notre avancé
+- Présentation de notre concept et de notre avancée
 - Production **_massive_** de créatures
 - Codage de la détection
-- Création de l'animation lumineuse
+- Emplacement de la présentation
 
 #### Blocages rencontrés
-- ... →   
-  *...*
+-  Notre système de capteurs seraient problématiques puisque nos méduses se gonflent et se dégonflent et la façon de faire actionner notre interaction serait par la détection de mouvement →   
+  *Changer une fois de plus notre système. Nous allons à la place de détecter le mouvement, revenir un peu sur notre ancienne proposition et faire que notre système alterne à la détection du mouvement des créatures. Lorsque le Kanji bouge en z et x, c'est là que le changement se produit*
 
 #### Notes de processus
 
 ><a href="https://www.figma.com/deck/YakpQHwAob4rrTvrJhvzig"><img src="documentation_collective/01__images/presentation.png"></img></a>
 
 #### Prochaines étapes
-- [ ] 
-      
+- [ ] Faire fonctionner le nouveau mode de détection
+- [ ] Trouver un matériau pour les antennes
+- [ ] Faire tenir les tuyaux, la lumière et les antennes
+- [ ] Créer une animation de lumière
+
 <details>
 <summary>📎 Pièces jointes & captures</summary>
 
+<img src="documentation_collective/01__images/prototype1.png">
+<img src="documentation_collective/01__images/prototype2.png">
 
 </details>
 </details>
