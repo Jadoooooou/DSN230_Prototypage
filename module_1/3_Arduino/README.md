@@ -8,7 +8,9 @@ Nous avons changer de language de programmation pour le **_Circuit Playground Ex
 
 Pour ce projet, j'y suis aller plus simple. Je trouvais que les sons de la bibliothèque d'Adafruit étaient très rétro, ce qui m'a inspiré à faire une animation du même style qu'un jeu vintage; Pong d'Atari 1973. L'animation était très simpliste, mais le code était un peu plus complexe; Je devais faire une animation des pexels pour simuler la balle, et lorsqu'un bouton (A ou B) était pressé, il simulait le coup d'une raquette de ping pong, avec un effet sonore. 
 
-<img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/1996156eb925730bba25c6dc57b012bd966a2862/module_1/3_Arduino/01_image_pong.webp" width="60%">
+<p align="center"> 
+<img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/1996156eb925730bba25c6dc57b012bd966a2862/module_1/3_Arduino/01_image_pong.webp" width="60%">   
+</p>
 
 Pour y arriver, j'ai créer un tableau des positions que la balle devrait parcourir.
 
@@ -24,3 +26,7 @@ Puis une fonction qui indiquait que lorsque le bon bouton était appuyé, la lec
 >   }   
 >   return false;   
 > }
+
+<p align="center"> 
+<img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/977896e330453add0d175d11c6d39eb620aea4b2/module_1/3_Arduino/01_image_CPE.jpeg" width="60%">
+</p>
