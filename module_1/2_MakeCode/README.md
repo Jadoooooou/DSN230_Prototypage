@@ -16,6 +16,6 @@ J'ai décider de faire un bouquet de fleurs interactifs. Puisque ma chambre se s
 
 > Touché de la fleur -> Électricité -> Donnée -> Fonction -> Retour visuel et sonore
 
-<img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/86fb114c3041197a84082ebd94b57c67ab9404e2/module_1/2_MakeCode/01_image_02.png" width="47.5%"> <img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/2040754c1e7eccb468b53e9906ea6d6be850c249/module_1/2_MakeCode/01_image_03.png" width="30%"> <img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/86fb114c3041197a84082ebd94b57c67ab9404e2/module_1/2_MakeCode/02_video_01.gif" width="30%">
+<img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/86fb114c3041197a84082ebd94b57c67ab9404e2/module_1/2_MakeCode/01_image_02.png" width="60%"> <img src="https://github.com/Jadoooooou/DSN230_Prototypage/blob/d3fa20aea39cfb28bd98726411cedb1f2186d429/module_1/2_MakeCode/02_video_01.gif" width="30%">
 
 
