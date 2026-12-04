@@ -13,11 +13,13 @@
 
 **Contexte :** *Notre projet s'adresse à un public qui sont moins sensibiliser de l'impact des humains sur l'écosystème.*
 
-**Interaction :** *Avec sa présence et ses mouvements, l’utilisateur perturbe l’environnement autour de lui, affectant les comportements et la lumière de nos  ...*
+**Interaction :** *Avec sa présence et ses gestes, l’utilisateur perturbe l’environnement autour de lui, affectant les comportements et la lumière de nos  ...*
 
 **Choix techniques et matériels :** *Notre idée de départ était de faire un contact avec les ... , pour une plus grosse sensibilisation, mais pour des contraintes de temps et de matériaux, nous avons décider d’utiliser un capteur de mouvements, qui vient aussi s’inscrire dans notre intention et ne change pas notre idée de départ.* 
 
-*Pour le matériel, nous nous sommes inspiré de références existantes, et nous cherchions un corps qui pouvait être mou.*
+*Pour le matériel, nous nous sommes inspiré de références existantes, et nous cherchions un corps qui pouvait être mou.* 
+
+**Membres :** *Audréane Dumais, responsable visuel, Élody Lamoureux, responsable assemblage, Jade Hébert, responsable à la coordination et documentation, et Justin Soulard, responsable technique et informatique*
 
 [Diagramme](https://github.com/Jadoooooou/DSN230_Prototypage/blob/9cda81174c7a6ee9e832cc5a1fe44938c2f95130/projet_final/01_Diagramme.md)
 
@@ -130,7 +132,7 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 <details>
 <summary>📎 Pièces jointes & captures</summary>
 <img src="documentation_collective/01__images/code_couleurs.png">
-<img src="documentation_collective/01__images/cartel.png">
+![démo](documentation_collective/03__gif/prototypage_02.gif)
 
 </details>
 </details>
@@ -164,8 +166,46 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 <details>
 <summary>📎 Pièces jointes & captures</summary>
 
-<img src="documentation_collective/01__images/prototype1.png">
-<img src="documentation_collective/01__images/prototype2.png">
+<img src="documentation_collective/01__images/prototype1.jpg" width="40%">
+<img src="documentation_collective/01__images/prototype2.jpg" width="40%">
+![démo](documentation_collective/03__gif/prototypage_03.gif)
+
+</details>
+</details>
+
+---
+
+### 12-03 — Montage   
+<details>
+<summary>Entrée</summary>
+
+#### Ce qui a été fait
+- Création d'un code fonctionnel
+- Production d'antennes
+- Soudage des fils pour l'interaction des Kanji avec les ESP32
+- Animation de lumière
+- Test des pompes (à 4 Kanji)
+
+#### Blocages rencontrés
+-  Perceuse pris lors du montage de notre installation →   
+  *Nous avons focuser sur le montage individuel des Kanji*
+
+#### Notes de processus
+
+>![notes brutes](documentation_collective/01__images/prototype3.png)
+
+#### Prochaines étapes
+- [ ] Stress Test
+- [ ] Installation finale
+ - [ ] Installation projecteur
+ - [ ] Installation des mini-ordinateurs
+ - [ ] Installation des Kanjis
+- [ ] Décoration
+
+<details>
+<summary>📎 Pièces jointes & captures</summary>
+
+![démo](documentation_collective/03__gif/prototypage_02.gif)
 
 </details>
 </details>
@@ -188,6 +228,7 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 |---|---|---|---|
 | `2026-11-05` | 0.1.0 | `Jade` | Création du journal |
 | `2026-11-19` | 0.2.0 | `Justin` | Changement d'interaction |
+| `2026-11-26` | 0.3.0 | `Justin` | Changement d'interaction |
 
 
 ---
