@@ -13,9 +13,9 @@
 
 **Contexte :** *Notre projet s'adresse à un public qui sont moins sensibiliser de l'impact des humains sur l'écosystème.*
 
-**Interaction :** *Avec sa présence et ses gestes, l’utilisateur perturbe l’environnement autour de lui, affectant les comportements et la lumière de nos  ...*
+**Interaction :** *Avec sa présence et ses gestes, l’utilisateur perturbe l’environnement autour de lui, affectant les comportements et la lumière de nos kanjis*
 
-**Choix techniques et matériels :** *Notre idée de départ était de faire un contact avec les ... , pour une plus grosse sensibilisation, mais pour des contraintes de temps et de matériaux, nous avons décider d’utiliser un capteur de mouvements, qui vient aussi s’inscrire dans notre intention et ne change pas notre idée de départ.* 
+**Choix techniques et matériels :** *Notre idée de départ était de faire un contact avec les kanjis pour une plus illustrer à quel point un écosystème peut être fragile* 
 
 *Pour le matériel, nous nous sommes inspiré de références existantes, et nous cherchions un corps qui pouvait être mou.* 
 
@@ -221,9 +221,8 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 - Support à projecteur
 - Décoration de l'environnement  
 
-#### Compilation vidéo du projet
-
-![compilation](documentation_collective/01__images/prototype3.png)
+</details>
+</details>
 
 ---
 ## Sources & références
@@ -249,7 +248,7 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 
 <div align="center">
 
-*Dernière modification : `2026-12-09`*
+*Dernière modification : `2026-12-10`*
 
 </div>
 
