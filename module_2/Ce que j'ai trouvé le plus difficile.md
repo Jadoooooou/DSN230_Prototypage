@@ -1,1 +1,5 @@
-Ce que j’ai trouvé le plus difficile dans ce module c'était d'apprendre comment connecter les fils sur le ESP32. Je n'avais jamais utiliser de *bread board* non plus.
+Ce que j’ai trouvé le plus difficile dans ce module c'était d'apprendre comment connecter les fils sur le ESP32. Je n'avais jamais utiliser de *bread board* non plus, donc je devais apprendre à comprendre comment il fonctionne et comment placer les fils et les différentes composantes pour créer un circuit qui fonctionne. Au début, je trouvais difficile de savoir où brancher chaque fil et de comprendre les liens entre les différentes connexions.
+
+Il ne suffisait pas de connecter les composantes : il fallait aussi comprendre comment les utiliser dans le code pour que l’ESP32 puisse recevoir des informations des capteurs et contrôler les actionneurs. J’ai dû apprendre à mieux comprendre le rôle de chaque connexion et de chaque composante afin de savoir comment elles communiquent entre elles.
+
+Il me reste plusieurs questions, notamment sur la façon de mieux organiser les branchements sur une *breadboard* et de savoir plus facilement où connecter chaque composante. J’aimerais aussi devenir plus à l’aise avec l’ESP32 et comprendre comment contrôler les mouvements des matériaux souples de manière plus précise et constante.
