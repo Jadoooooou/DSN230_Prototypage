@@ -19,7 +19,7 @@
 
 *Pour le matériel, nous nous sommes inspiré de références existantes, et nous cherchions un corps qui pouvait être mou.* 
 
-**Membres :** *[Audréane Dumais](lien), responsable visuel, [Élody Lamoureux](lien), responsable assemblage, [Jade Hébert](https://github.com/Jadoooooou/DSN230_Prototypage/tree/main/projet_final), responsable à la coordination et documentation, et [Justin Soulard](lien), responsable technique et informatique*
+**Membres :** *[Audréane Dumais](https://github.com/audredum-hue/DNS230.git), responsable visuel, [Élody Lamoureux](lien), responsable assemblage, [Jade Hébert](https://github.com/Jadoooooou/DSN230_Prototypage/tree/main/projet_final), responsable à la coordination et documentation, et [Justin Soulard](lien), responsable technique et informatique*
 
 [Diagramme](https://github.com/Jadoooooou/DSN230_Prototypage/blob/9cda81174c7a6ee9e832cc5a1fe44938c2f95130/projet_final/01_Diagramme.md)
 
@@ -212,6 +212,20 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 
 ---
 
+### 12-09 — *Stress Test*   
+<details>
+<summary>Entrée</summary>
+
+#### Ce qui a été fait
+- Stress Test
+- Support à projecteur
+- Décoration de l'environnement  
+
+#### Compilation vidéo du projet
+
+![compilation](documentation_collective/01__images/prototype3.png)
+
+---
 ## Sources & références
 
 | # | Titre <img width="300">| Type <img width="300"> | Lien <img width="100"> |
@@ -235,7 +249,7 @@ https://trello.com/invite/b/6aff263a9ccdf87b76820a27/ATTI7f8da8d1c0c89679886a873
 
 <div align="center">
 
-*Dernière modification : `2026-12-04`*
+*Dernière modification : `2026-12-09`*
 
 </div>
 
